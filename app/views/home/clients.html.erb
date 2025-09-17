@@ -1,0 +1,32 @@
+<div class="header">
+  <h1>Clients List</h1>
+  <p>Displaying all clients from the database</p>
+</div>
+
+<% if @clients.any? %>
+  <div class="clients-grid">
+    <% @clients.each do |client| %>
+      <div class="client-card">
+        <div class="client-name"><%= client.name %></div>
+        <a href="mailto:<%= client.email %>" class="client-email"><%= client.email %></a>
+        <% if client.phone.present? %>
+          <div class="client-phone">📞 <%= client.phone %></div>
+        <% end %>
+        <% if client.address.present? %>
+          <div class="client-address">📍 <%= client.address %></div>
+        <% end %>
+      </div>
+    <% end %>
+  </div>
+<% else %>
+  <div class="api-info">
+    <h3>No clients found</h3>
+    <p>Use the API to create some clients first!</p>
+    <p>Try this curl command:</p>
+    <code class="api-endpoint">
+      curl -X POST http://localhost:3000/api/v1/clients \<br>
+      &nbsp;&nbsp;-H "Content-Type: application/json" \<br>
+      &nbsp;&nbsp;-d '{"client":{"name":"John Doe","email":"john@example.com"}}'
+    </code>
+  </div>
+<% end %>

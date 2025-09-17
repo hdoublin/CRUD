@@ -1,0 +1,9 @@
+.navigation {
+    display: flex;
+    justify-content: center;
+    /* Better centered alignment */
+    align-items: center;
+    gap: 20px;
+    /* Proper spacing between nav items */
+    /* ... rest of the styles */
+}

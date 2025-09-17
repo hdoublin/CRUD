@@ -1,0 +1,32 @@
+<div class="header">
+  <h1>Ruby on Rails REST API Demo</h1>
+  <p>A simple Rails application with client management API</p>
+</div>
+
+<div class="api-info">
+  <h3>Available API Endpoints:</h3>
+  <code class="api-endpoint">GET /api/v1/clients - List all clients with optional filters</code>
+  <code class="api-endpoint">GET /api/v1/clients?name=john - Filter by name</code>
+  <code class="api-endpoint">GET /api/v1/clients?email=gmail - Filter by email</code>
+  <code class="api-endpoint">GET /api/v1/clients/:id - Get specific client</code>
+  <code class="api-endpoint">POST /api/v1/clients - Create new client</code>
+  <code class="api-endpoint">PUT /api/v1/clients/:id - Update client</code>
+  <code class="api-endpoint">DELETE /api/v1/clients/:id - Delete client</code>
+</div>
+
+<div class="api-info">
+  <h3>Example API Usage:</h3>
+  <p><strong>Create a client:</strong></p>
+  <code class="api-endpoint">
+    POST /api/v1/clients<br>
+    Content-Type: application/json<br><br>
+    {<br>
+    &nbsp;&nbsp;"client": {<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;"name": "John Doe",<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;"email": "john@example.com",<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;"phone": "+1234567890",<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;"address": "123 Main St"<br>
+    &nbsp;&nbsp;}<br>
+    }
+  </code>
+</div>
